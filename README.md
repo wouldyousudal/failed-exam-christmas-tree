@@ -3,7 +3,9 @@
 학점이 장식으로 걸린 트리 주위를 산타가 돌다가, `F` 시험지를 선물하고 갑니다.
 Python과 pygame-ce로 그린 30초 무한 반복 애니메이션입니다.
 
-<img src="assets/snapshot_p0_780.png" alt="미리보기" width="240">
+<p align="center">
+  <img src="assets/snapshot_p0_780.png" alt="미리보기" width="360">
+</p>
 
 ## 실행 방법
 
