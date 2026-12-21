@@ -4,7 +4,7 @@
 Python과 pygame-ce로 그린 30초 무한 반복 애니메이션입니다.
 
 <p align="center">
-  <img src="assets/snapshot_p0_780.png" alt="미리보기" width="360">
+  <img src="assets/snapshot_p0_780.png" alt="미리보기" width="240">
 </p>
 
 ## 실행 방법
